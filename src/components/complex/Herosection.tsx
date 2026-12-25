@@ -31,8 +31,8 @@ export function HeroSection() {
         </Button>
 
         <div className="flex flex-wrap justify-center gap-8 mt-16 text-sm text-gray-400">
-          <Feature icon={<TrendingUp className="w-4 h-4 text-green-400" />} text="10,000+ Career Paths Analyzed" />
-          <Feature icon={<Target className="w-4 h-4 text-blue-400" />} text="95% Success Rate" />
+          <Feature icon={<TrendingUp className="w-4 h-4 text-green-400" />} text="Personal Career Roadmaps" />
+          <Feature icon={<Target className="w-4 h-4 text-blue-400" />} text="Resume Analysis" />
           <Feature icon={<Sparkles className="w-4 h-4 text-purple-400" />} text="AI-Powered Insights" />
         </div>
       </div>

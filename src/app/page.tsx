@@ -67,11 +67,11 @@ export default function AICareerCoachLanding () {
           <div className='flex flex-wrap justify-center gap-8 mt-16 text-sm text-gray-400 animate-slide-in delay-400'>
             <div className='flex items-center gap-2'>
               <TrendingUp className='w-4 h-4 text-green-400' />
-              <span>10,000+ Career Paths Analyzed</span>
+              <span>Personal Career Roadmaps</span>
             </div>
             <div className='flex items-center gap-2'>
               <Target className='w-4 h-4 text-blue-400' />
-              <span>95% Success Rate</span>
+              <span>Resume Analysis</span>
             </div>
             <div className='flex items-center gap-2'>
               <Sparkles className='w-4 h-4 text-purple-400' />
